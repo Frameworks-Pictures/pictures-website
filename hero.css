@@ -389,7 +389,7 @@
 
 @media print{
 	
-	#hero, #abouthero, #testimonialhero, #portfoliohero, #contacthero, #formshero, #privacyhero, #termshero {
+	#hero, #abouthero, #staffhero, #projecthero, #involvehero, #weatherreporthero, #redelephanthero, #throughthekeyholehero, #atyourservicehero, #rewrittenhero, #cezannehero, #crosswalkedhero, #twbmhero {
 		display: none;
 	}
 }

@@ -509,7 +509,7 @@ thead {
 
 @media print{
 	
-	header, footer {
+	header, footer, .ytembed, .ytembedvert, iframe {
 		display: none;
 	}
 }
