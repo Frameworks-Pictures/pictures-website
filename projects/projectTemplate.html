@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Get Involved || Frameworks Pictures</title>
+    <title>_________________ || Frameworks Pictures</title>
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/hero.css">
     <link rel="icon" href="/files/logos/favicon.ico" type="image/x-icon">
@@ -18,7 +18,7 @@
                 <div id="header">
                     <button class="mobileMenu">&#9776;</button>
                     <div class="logo"> 
-                        <a href="/index.html"><img src="/files/logos/long_white_text.png" alt="Frameworks Pictures Logo"></a>
+                        <a href="/index.html"><img src="/files/logos/FrameworksPicturesHorizontalWordmark-White.webp" alt="Frameworks Pictures Logo"></a>
                     </div>
                 </div>
                 <ul class="nav-links">
@@ -27,39 +27,40 @@
                     <li><a href="/staff.html">Our Staff</a></li>
                     <li><a href="/projects.html">Our Projects</a></li>
                     <li><a href="/getinvolved.html">Get Involved</a></li>
-                    <li><a href="https://secure.givelively.org/donate/frameworks-pictures/">Donate</a></li>
+                    <li><a href="https://donorbox.org/frameworks-pictures">Donate</a></li>
                 </ul>
             </nav>
+            <div id="pleasekillme">
+                <ul class="mmNavLinks">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/staff.html">Our Staff</a></li>
+                    <li><a href="/projects.html">Our Projects</a></li>
+                    <li><a href="/getinvolved.html">Get Involved</a></li>
+                    <li><a href="https://donorbox.org/frameworks-pictures">Donate</a></li>
+                </ul>
+            </div>
         </div>
     </header>
-    <div id="pleasekillme">
-                    <ul class="mmNavLinks">
-                        <li><a href="/index.html">Home</a></li>
-                        <li><a href="/about.html">About</a></li>
-                        <li><a href="/staff.html">Our Staff</a></li>
-                        <li><a href="/projects.html">Our Projects</a></li>
-                        <li><a href="/getinvolved.html">Get Involved</a></li>
-                        <li><a href="https://secure.givelively.org/donate/frameworks-pictures/">Donate</a></li>
-                    </ul>
-                <script>
-                    var acc = document.getElementsByClassName("mobileMenu");
 
-                    for (var i = 0; i < acc.length; i++) {
-                      acc[i].addEventListener("click", function() {
-                        this.classList.toggle("active");
+    <script>
+        var acc = document.getElementsByClassName("mobileMenu");
 
-                        var mmNavLinks = document.querySelectorAll(".mmNavLinks");
-                        mmNavLinks.forEach(function(link) {
-                          if (link.style.maxHeight) {
-                            link.style.maxHeight = null;
-                          } else {
-                            link.style.maxHeight = link.scrollHeight + "px";
-                          }
-                        });
-                      });
+        for (var i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+
+                var mmNavLinks = document.querySelectorAll(".mmNavLinks");
+                mmNavLinks.forEach(function(link) {
+                    if (link.style.maxHeight) {
+                        link.style.maxHeight = null;
+                    } else {
+                        link.style.maxHeight = link.scrollHeight + "px";
                     }
-                </script>
-            </div>
+                });
+            });
+        }
+    </script>
 
 <section id="portfoliohero">
     <div class="container">
@@ -73,8 +74,8 @@
         <br>
         <div class="project-grid">
             <div class="project-left-col">
-                <!-- YouTube embed should be 500x275px -->
-                <iframe width="500" height="275" src="https://www.youtube.com/embed/oAiE-CXmrAw?si=xbVwRr2-60EXSzxw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <!-- replace ht and wd with 'class="ytembed"' -->
+                <iframe class="ytembed" src="https://www.youtube.com/embed/oAiE-CXmrAw?si=xbVwRr2-60EXSzxw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
             <div class="project-right-col">
                 <p>The description of the film would go here.</p>
@@ -100,14 +101,14 @@
 <footer>
     <div class="container">
         <br>
-        <a href="https://www.facebook.com/FrameworksPicturesMI/" target="_blank" rel="noopener noreferrer"><img src="files/logos/socialIcons/facebook.png" width="30"></a> 
+        <a href="https://www.facebook.com/FrameworksPicturesMI/" target="_blank" rel="noopener noreferrer"><img src="/files/logos/socialIcons/facebook.png" width="30"></a> 
         &nbsp; 
-        <a href="https://www.youtube.com/@frameworkspictures" target="_blank" rel="noopener noreferrer"><img src="files/logos/socialIcons/youtube.png" width="30"></a> 
+        <a href="https://www.youtube.com/@frameworkspictures" target="_blank" rel="noopener noreferrer"><img src="/files/logos/socialIcons/youtube.png" width="30"></a> 
         &nbsp; 
-        <a href="https://www.instagram.com/frameworks.pictures/" target="_blank" rel="noopener noreferrer"><img src="files/logos/socialIcons/instagram.png" width="30"></a>
+        <a href="https://www.instagram.com/frameworks.pictures/" target="_blank" rel="noopener noreferrer"><img src="/files/logos/socialIcons/instagram.png" width="30"></a>
         <br>
         <br>
-        <p>&copy; 2026 Frameworks Pictures</p>
+        <p>&copy; 2027 Frameworks Pictures<br>A DBA name of Frameworks Videography LLC</p>
         <p><a class="footanchor" href="mailto:hello@frameworkspictures.org">hello@frameworkspictures.org</a></p>
         <p>All Rights Reserved</p>
         <br>

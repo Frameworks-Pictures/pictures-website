@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewritten || Frameworks Pictures</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/hero.css">
+    <link rel="icon" href="/files/logos/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="/files/logos/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://use.typekit.net/wwi5kiw.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div id="header">
+                    <button class="mobileMenu">&#9776;</button>
+                    <div class="logo"> 
+                        <a href="/index.html"><img src="/files/logos/FrameworksPicturesHorizontalWordmark-White.webp" alt="Frameworks Pictures Logo"></a>
+                    </div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/staff.html">Our Staff</a></li>
+                    <li><a href="/projects.html">Our Projects</a></li>
+                    <li><a href="/getinvolved.html">Get Involved</a></li>
+                    <li><a href="https://donorbox.org/frameworks-pictures">Donate</a></li>
+                </ul>
+            </nav>
+            <div id="pleasekillme">
+                <ul class="mmNavLinks">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/staff.html">Our Staff</a></li>
+                    <li><a href="/projects.html">Our Projects</a></li>
+                    <li><a href="/getinvolved.html">Get Involved</a></li>
+                    <li><a href="https://donorbox.org/frameworks-pictures">Donate</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <script>
+        var acc = document.getElementsByClassName("mobileMenu");
+
+        for (var i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+
+                var mmNavLinks = document.querySelectorAll(".mmNavLinks");
+                mmNavLinks.forEach(function(link) {
+                    if (link.style.maxHeight) {
+                        link.style.maxHeight = null;
+                    } else {
+                        link.style.maxHeight = link.scrollHeight + "px";
+                    }
+                });
+            });
+        }
+    </script>
+
+<section id="rewrittenhero">
+    <div class="container">
+        <h2></h2>
+    </div>
+</section>
+
+<div id="wrapper">
+    <section id="project">
+        <br>
+        <br>
+        <div class="project-grid">
+            <div class="project-left-col">
+                <!-- replace ht and wd with 'class="ytembed"' -->
+                <iframe class="ytembed" src="https://www.youtube.com/embed/QiUydcZTlDA?si=XckW9VRXwFpJ415o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="project-right-col">
+                <h2>Cast and Crew</h2>
+                <p>Directed by: Max Watkins</p>
+                <p>Written by: Ethan Kauffman, Taylor Ochoa, Kasper Roland-Schneider, Max Watkins</p>
+                <p>Director of Photography: Ethan Kauffman</p>
+                <p>Edited by: Taylor Ochoa, Max Watkins</p>
+                <p>Audio Design: Max Watkins</p>
+                <p>Gaffer: Kasper Roland-Schneider</p>
+                <p>Set Designer: Kasper Roland-Schneider</p>
+
+                <br>
+
+                <h3>Cast:</h3>
+                <p>Luke Johnson</p>
+                <p>Kellie VerWoert</p>
+                <p>JJ Sanchez</p>
+                <p>Bill Vincent</p>
+
+                <br>
+
+                <p>Worm Wrangler: Kasper Roland-Schneider</p>
+
+                <br>
+                
+                <h3>Special Thanks:</h3>
+                <p>Studio C - Okemos</p>
+
+
+            </div>
+            <div class="project-left-col">
+                <h2>Awards</h2>
+                <ul>
+                    
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+</div>
+
+<footer>
+    <div class="container">
+        <br>
+        <a href="https://www.facebook.com/FrameworksPicturesMI/" target="_blank" rel="noopener noreferrer"><img src="/files/logos/socialIcons/facebook.png" width="30"></a> 
+        &nbsp; 
+        <a href="https://www.youtube.com/@frameworkspictures" target="_blank" rel="noopener noreferrer"><img src="/files/logos/socialIcons/youtube.png" width="30"></a> 
+        &nbsp; 
+        <a href="https://www.instagram.com/frameworks.pictures/" target="_blank" rel="noopener noreferrer"><img src="/files/logos/socialIcons/instagram.png" width="30"></a>
+        <br>
+        <br>
+        <p>&copy; 2027 Frameworks Pictures<br>A DBA name of Frameworks Videography LLC</p>
+        <p><a class="footanchor" href="mailto:hello@frameworkspictures.org">hello@frameworkspictures.org</a></p>
+        <p>All Rights Reserved</p>
+        <br>
+    </div>
+</footer>
+
+</body>
+</html>

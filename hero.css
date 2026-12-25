@@ -64,6 +64,19 @@
     margin-bottom: 30px; /* Increase spacing between subtitle and button */
 }
 
+/* Hero Credit*/
+
+.hero-credit {
+    position: absolute;
+    right: 16px;
+    bottom: 12px;
+    margin: 0;
+    padding: 4px 8px;
+    font-size: 12px;
+    line-height: 1.2;
+    color: rgba(255, 255, 255, 0.85);
+    z-index: 2;
+}
 
 
 /*ABOUT Hero*/
@@ -78,7 +91,7 @@
     display: flex;
     flex-direction: column;
     justify-content: center; /* Vertically center the content */
-    background-image: url('files/photos/abouthero.jpg'); /* Background image */
+    background-image: url('files/photos/heros/abouthero.webp'); /* Background image */
     background-size: cover;
     background-position: center center; /* Center the background image */
     max-width: 100%; /* Limit the maximum width of the background image */
@@ -91,16 +104,9 @@
     line-height: 1.4; /* Increase line-height for better spacing */
 }
 
-#abouthero p {
-    color: #fff; /* Adjust text color to white */
-    font-size: 24px; /* Adjust font size for better readability */
-    margin-bottom: 30px; /* Increase spacing between subtitle and button */
-}
+/*STAFF Hero*/
 
-
-/*TESTIMONIAL Hero*/
-
-#testimonialhero {
+#staffhero {
     padding-top: 80px;
     position: relative;
     text-align: center;
@@ -110,28 +116,22 @@
     display: flex;
     flex-direction: column;
     justify-content: center; /* Vertically center the content */
-    background-image: url('files/photos/testimonialhero.jpg'); /* Background image */
+    background-image: url('files/photos/heros/staffhero.webp'); /* Background image */
     background-size: cover;
     background-position: center center; /* Center the background image */
     max-width: 100%; /* Limit the maximum width of the background image */
     max-height: 500px; /* Limit the maximum height of the background image */
 }
 
-#testimonialhero h2 {
+#staffhero h2 {
     font-size: 48px; /* Increase the font size of the main heading */
     margin-bottom: 20px; /* Add margin to separate from the subtitle */
     line-height: 1.4; /* Increase line-height for better spacing */
 }
 
-#testimonialhero p {
-    color: #fff; /* Adjust text color to white */
-    font-size: 24px; /* Adjust font size for better readability */
-    margin-bottom: 30px; /* Increase spacing between subtitle and button */
-}
+/*PROJECT Hero*/
 
-/*PORTFOLIO Hero*/
-
-#portfoliohero {
+#projecthero {
     padding-top: 80px;
     position: relative;
     text-align: center;
@@ -141,29 +141,23 @@
     display: flex;
     flex-direction: column;
     justify-content: center; /* Vertically center the content */
-    background-image: url('files/photos/portfoliohero.jpg'); /* Background image */
+    background-image: url('files/photos/heros/projecthero.webp'); /* Background image */
     background-size: cover;
     background-position: center center; /* Center the background image */
     max-width: 100%; /* Limit the maximum width of the background image */
     max-height: 500px; /* Limit the maximum height of the background image */
 }
 
-#portfoliohero h2 {
+#projecthero h2 {
     font-size: 48px; /* Increase the font size of the main heading */
     margin-bottom: 20px; /* Add margin to separate from the subtitle */
     line-height: 1.4; /* Increase line-height for better spacing */
 }
 
-#portfoliohero p {
-    color: #fff; /* Adjust text color to white */
-    font-size: 24px; /* Adjust font size for better readability */
-    margin-bottom: 30px; /* Increase spacing between subtitle and button */
-}
 
+/*GET INVOLVED Hero*/
 
-/*CONTACT Hero*/
-
-#contacthero {
+#involvedhero {
     padding-top: 80px;
     position: relative;
     text-align: center;
@@ -173,28 +167,24 @@
     display: flex;
     flex-direction: column;
     justify-content: center; /* Vertically center the content */
-    background-image: url('files/photos/contacthero.jpg'); /* Background image */
+    background-image: url('files/photos/heros/involvedhero.webp'); /* Background image */
     background-size: cover;
     background-position: center center; /* Center the background image */
     max-width: 100%; /* Limit the maximum width of the background image */
     max-height: 500px; /* Limit the maximum height of the background image */
 }
 
-#contacthero h2 {
+#involvedhero h2 {
     font-size: 48px; /* Increase the font size of the main heading */
     margin-bottom: 20px; /* Add margin to separate from the subtitle */
     line-height: 1.4; /* Increase line-height for better spacing */
 }
 
-#contacthero p {
-    color: #fff; /* Adjust text color to white */
-    font-size: 24px; /* Adjust font size for better readability */
-    margin-bottom: 30px; /* Increase spacing between subtitle and button */
-}
+/* PROJECT HEROS */
 
-/*FORMS Hero*/
+/* WEATHER REPORT hero */
 
-#formshero {
+#weatherreporthero {
     padding-top: 80px;
     position: relative;
     text-align: center;
@@ -204,28 +194,22 @@
     display: flex;
     flex-direction: column;
     justify-content: center; /* Vertically center the content */
-    background-image: url('files/photos/formshero.jpg'); /* Background image */
+    background-image: url('files/photos/heros/weatherreporthero.webp'); /* Background image */
     background-size: cover;
     background-position: center center; /* Center the background image */
     max-width: 100%; /* Limit the maximum width of the background image */
     max-height: 500px; /* Limit the maximum height of the background image */
 }
 
-#formshero h2 {
+#weatherreporthero h2 {
     font-size: 48px; /* Increase the font size of the main heading */
     margin-bottom: 20px; /* Add margin to separate from the subtitle */
     line-height: 1.4; /* Increase line-height for better spacing */
 }
 
-#formshero p {
-    color: #fff; /* Adjust text color to white */
-    font-size: 24px; /* Adjust font size for better readability */
-    margin-bottom: 30px; /* Increase spacing between subtitle and button */
-}
+/* RED ELEPHANT hero */
 
-/*PRIVACY Hero*/
-
-#privacyhero {
+#redelephanthero {
     padding-top: 80px;
     position: relative;
     text-align: center;
@@ -235,28 +219,22 @@
     display: flex;
     flex-direction: column;
     justify-content: center; /* Vertically center the content */
-    background-image: url('files/photos/privacyhero.jpg'); /* Background image */
+    background-image: url('files/photos/heros/redelephanthero.webp'); /* Background image */
     background-size: cover;
     background-position: center center; /* Center the background image */
     max-width: 100%; /* Limit the maximum width of the background image */
     max-height: 500px; /* Limit the maximum height of the background image */
 }
 
-#privacyhero h2 {
+#redelephanthero h2 {
     font-size: 48px; /* Increase the font size of the main heading */
     margin-bottom: 20px; /* Add margin to separate from the subtitle */
     line-height: 1.4; /* Increase line-height for better spacing */
 }
 
-#privacyhero p {
-    color: #fff; /* Adjust text color to white */
-    font-size: 24px; /* Adjust font size for better readability */
-    margin-bottom: 30px; /* Increase spacing between subtitle and button */
-}
+/* THROUGH THE KEYHOLE hero */
 
-/*TERMS Hero*/
-
-#termshero {
+#throughthekeyholehero {
     padding-top: 80px;
     position: relative;
     text-align: center;
@@ -266,23 +244,147 @@
     display: flex;
     flex-direction: column;
     justify-content: center; /* Vertically center the content */
-    background-image: url('files/photos/termshero.jpg'); /* Background image */
+    background-image: url('files/photos/heros/throughthekeyholehero.webp'); /* Background image */
     background-size: cover;
     background-position: center center; /* Center the background image */
     max-width: 100%; /* Limit the maximum width of the background image */
     max-height: 500px; /* Limit the maximum height of the background image */
 }
 
-#termshero h2 {
+#throughthekeyholehero h2 {
     font-size: 48px; /* Increase the font size of the main heading */
     margin-bottom: 20px; /* Add margin to separate from the subtitle */
     line-height: 1.4; /* Increase line-height for better spacing */
 }
 
-#termshero p {
-    color: #fff; /* Adjust text color to white */
-    font-size: 24px; /* Adjust font size for better readability */
-    margin-bottom: 30px; /* Increase spacing between subtitle and button */
+/* AT YOUR SERVICE hero */
+
+#atyourservicehero {
+    padding-top: 80px;
+    position: relative;
+    text-align: center;
+    color: #fff;
+    overflow: hidden;
+    height: 500px; /* Reduce the height of the hero section */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertically center the content */
+    background-image: url('files/photos/heros/atyourservicehero.webp'); /* Background image */
+    background-size: cover;
+    background-position: center center; /* Center the background image */
+    max-width: 100%; /* Limit the maximum width of the background image */
+    max-height: 500px; /* Limit the maximum height of the background image */
+}
+
+#atyourservicehero h2 {
+    font-size: 48px; /* Increase the font size of the main heading */
+    margin-bottom: 20px; /* Add margin to separate from the subtitle */
+    line-height: 1.4; /* Increase line-height for better spacing */
+}
+
+/* REWRITTEN hero */
+
+#rewrittenhero {
+    padding-top: 80px;
+    position: relative;
+    text-align: center;
+    color: #fff;
+    overflow: hidden;
+    height: 500px; /* Reduce the height of the hero section */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertically center the content */
+    background-image: url('files/photos/heros/rewrittenhero.webp'); /* Background image */
+    background-size: cover;
+    background-position: center center; /* Center the background image */
+    max-width: 100%; /* Limit the maximum width of the background image */
+    max-height: 500px; /* Limit the maximum height of the background image */
+}
+
+#rewrittenhero h2 {
+    font-size: 48px; /* Increase the font size of the main heading */
+    margin-bottom: 20px; /* Add margin to separate from the subtitle */
+    line-height: 1.4; /* Increase line-height for better spacing */
+}
+
+/* CEZANNE hero */
+
+#cezannehero {
+    padding-top: 80px;
+    position: relative;
+    text-align: center;
+    color: #fff;
+    overflow: hidden;
+    height: 500px; /* Reduce the height of the hero section */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertically center the content */
+    background-image: url('files/photos/heros/seeinglikecezannehero.webp'); /* Background image */
+    background-size: cover;
+    background-position: center center; /* Center the background image */
+    max-width: 100%; /* Limit the maximum width of the background image */
+    max-height: 500px; /* Limit the maximum height of the background image */
+}
+
+#cezannehero h2 {
+    font-size: 48px; /* Increase the font size of the main heading */
+    margin-bottom: 20px; /* Add margin to separate from the subtitle */
+    line-height: 1.4; /* Increase line-height for better spacing */
+}
+
+/* STAR CROSSWALKED hero */
+
+#crosswalkedhero {
+    padding-top: 80px;
+    position: relative;
+    text-align: center;
+    color: #fff;
+    overflow: hidden;
+    height: 500px; /* Reduce the height of the hero section */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertically center the content */
+    background-image: url('files/photos/heros/starcrosswalkedhero.webp'); /* Background image */
+    background-size: cover;
+    background-position: center center; /* Center the background image */
+    max-width: 100%; /* Limit the maximum width of the background image */
+    max-height: 500px; /* Limit the maximum height of the background image */
+}
+
+#crosswalkedhero h2 {
+    font-size: 48px; /* Increase the font size of the main heading */
+    margin-bottom: 20px; /* Add margin to separate from the subtitle */
+    line-height: 1.4; /* Increase line-height for better spacing */
+}
+
+/* THERE WILL BE MILK hero */
+
+#twbmhero {
+    padding-top: 80px;
+    position: relative;
+    text-align: center;
+    color: #fff;
+    overflow: hidden;
+    height: 500px; /* Reduce the height of the hero section */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertically center the content */
+    background-image: url('files/photos/heros/twbmhero.webp'); /* Background image */
+    background-size: cover;
+    background-position: center center; /* Center the background image */
+    max-width: 100%; /* Limit the maximum width of the background image */
+    max-height: 500px; /* Limit the maximum height of the background image */
+}
+
+#twbmhero h2 {
+    font-size: 48px; /* Increase the font size of the main heading */
+    margin-bottom: 20px; /* Add margin to separate from the subtitle */
+    line-height: 1.4; /* Increase line-height for better spacing */
+}
+
+.heroimg {
+    width: 100%;
+    max-width:750px;
 }
 
 @media print{

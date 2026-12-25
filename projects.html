@@ -18,7 +18,7 @@
                 <div id="header">
                     <button class="mobileMenu">&#9776;</button>
                     <div class="logo"> 
-                        <a href="index.html"><img src="files/logos/long_white_text.png" alt="Frameworks Pictures Logo"></a>
+                        <a href="index.html"><img src="files/logos/FrameworksPicturesHorizontalWordmark-White.webp" alt="Frameworks Pictures Logo"></a>
                     </div>
                 </div>
                 <ul class="nav-links">
@@ -27,43 +27,45 @@
                     <li><a href="staff.html">Our Staff</a></li>
                     <li><a href="projects.html">Our Projects</a></li>
                     <li><a href="getinvolved.html">Get Involved</a></li>
-                    <li><a href="https://secure.givelively.org/donate/frameworks-pictures/">Donate</a></li>
+                    <li><a href="https://donorbox.org/frameworks-pictures">Donate</a></li>
                 </ul>
             </nav>
+            <div id="pleasekillme">
+                <ul class="mmNavLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="staff.html">Our Staff</a></li>
+                    <li><a href="projects.html">Our Projects</a></li>
+                    <li><a href="getinvolved.html">Get Involved</a></li>
+                    <li><a href="https://donorbox.org/frameworks-pictures">Donate</a></li>
+                </ul>
+            </div>
         </div>
     </header>
-    <div id="pleasekillme">
-                    <ul class="mmNavLinks">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="staff.html">Our Staff</a></li>
-                        <li><a href="projects.html">Our Projects</a></li>
-                        <li><a href="getinvolved.html">Get Involved</a></li>
-                        <li><a href="https://secure.givelively.org/donate/frameworks-pictures/">Donate</a></li>
-                    </ul>
-                <script>
-                    var acc = document.getElementsByClassName("mobileMenu");
 
-                    for (var i = 0; i < acc.length; i++) {
-                      acc[i].addEventListener("click", function() {
-                        this.classList.toggle("active");
+    <script>
+        var acc = document.getElementsByClassName("mobileMenu");
 
-                        var mmNavLinks = document.querySelectorAll(".mmNavLinks");
-                        mmNavLinks.forEach(function(link) {
-                          if (link.style.maxHeight) {
-                            link.style.maxHeight = null;
-                          } else {
-                            link.style.maxHeight = link.scrollHeight + "px";
-                          }
-                        });
-                      });
+        for (var i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+
+                var mmNavLinks = document.querySelectorAll(".mmNavLinks");
+                mmNavLinks.forEach(function(link) {
+                    if (link.style.maxHeight) {
+                        link.style.maxHeight = null;
+                    } else {
+                        link.style.maxHeight = link.scrollHeight + "px";
                     }
-                </script>
-            </div>
+                });
+            });
+        }
+    </script>
 
-<section id="portfoliohero">
+<section id="projecthero">
     <div class="container">
         <h2>Our Projects</h2>
+        <p class="hero-credit">Image Credit: Hannah Foster</p>
     </div>
 </section>
 
@@ -77,49 +79,55 @@
 
                 <!-- Weather Report -->
                 <div class="card">
-                    <img src="files/photos/projects/weatherReport.png" alt="Weather Report Thumbnail">
+                    <img src="files/photos/projects/twbm.webp" alt="There Will Be Milk">
+                    <br>
+                    <h2><b>There Will Be Milk</b></h2>
+                    <p><a href="projects/thereWillBeMilk.html" class="btn">Learn More</a> &nbsp; <a href="https://youtube.com/shorts/dz9eahKVEGg?si=qv3DlK-xA8WZh5hv" target="_blank" rel="noopener noreferrer" class="btn">Watch on Youtube</a></p>
+                </div>
+                <div class="card">
+                    <img src="files/photos/projects/weatherReport.webp" alt="Weather Report Thumbnail">
                     <br>
                     <h2><b>Weather Report</b></h2>
                     <p><a href="projects/weatherReport.html" class="btn">Learn More</a> &nbsp; <a href="https://www.youtube.com/watch?v=oAiE-CXmrAw" target="_blank" rel="noopener noreferrer" class="btn">Watch on Youtube</a></p>
                 </div>
                 <!-- Red Elephant -->
                 <div class="card">
-                    <img src="files/photos/projects/redElephant.jpg" alt="Red Elephant Thumbnail">
+                    <img src="files/photos/projects/redElephant.webp" alt="Red Elephant Thumbnail">
                     <br>
                     <h2><b>Red Elephant</b></h2>
                     <p><a href="projects/redElephant.html" class="btn">Learn More</a> &nbsp; <a href="https://www.youtube.com/watch?v=ldPBMSlwfuw" target="_blank" rel="noopener noreferrer" class="btn">Watch on Youtube</a></p>
                 </div>
                 <!-- Through the Keyhole -->
                 <div class="card">
-                    <img src="files/photos/projects/throughTheKeyhole.jpg" alt="Through the Keyhole Thumbnail">
+                    <img src="files/photos/projects/throughTheKeyhole.webp" alt="Through the Keyhole Thumbnail">
                     <br>
                     <h2><b>Through the Keyhole</b></h2>
                     <p><a href="projects/throughTheKeyhole.html" class="btn">Learn More</a> &nbsp; <a href="https://www.youtube.com/watch?v=9GxIUqHFHdE" target="_blank" rel="noopener noreferrer" class="btn">Watch on Youtube</a></p>
                 </div>
                 <!-- Rewritten -->
                 <div class="card">
-                    <img src="files/photos/projects/rewritten.jpg" alt="Rewritten Thumbnail">
+                    <img src="files/photos/projects/rewritten.webp" alt="Rewritten Thumbnail">
                     <br>
                     <h2><b>Rewritten</b></h2>
                     <p><a href="projects/rewritten.html" class="btn">Learn More</a> &nbsp; <a href="https://www.youtube.com/watch?v=QiUydcZTlDA" target="_blank" rel="noopener noreferrer" class="btn">Watch on Youtube</a></p>
                 </div>
                 <!-- Seeing like Cezanne -->
                 <div class="card">
-                    <img src="files/photos/projects/cezanne.jpg" alt="Seeing like Cezanne Thumbnail">
+                    <img src="files/photos/projects/cezanne.webp" alt="Seeing like Cezanne Thumbnail">
                     <br>
                     <h2><b>Seeing like Cézanne</b></h2>
                     <p><a href="projects/seeingLikeCezanne.html" class="btn">Learn More</a> &nbsp; <a href="https://www.youtube.com/watch?v=cjEKu_uHmco" target="_blank" rel="noopener noreferrer" class="btn">Watch on Youtube</a></p>
                 </div>
                 <!-- Star Crosswalked -->
                 <div class="card">
-                    <img src="files/photos/projects/starCrosswalked.jpg" alt="Star Crosswalked Thumbnail">
+                    <img src="files/photos/projects/starCrosswalked.webp" alt="Star Crosswalked Thumbnail">
                     <br>
                     <h2><b>Star Crosswalked</b></h2>
                     <p><a href="projects/starCrosswalked.html" class="btn">Learn More</a> &nbsp; <a href="https://www.youtube.com/watch?v=iXgE_FVlkLY" target="_blank" rel="noopener noreferrer" class="btn">Watch on Youtube</a></p>
                 </div>
                 <!-- At Your Service -->
                 <div class="card">
-                    <img src="files/photos/projects/atYourService.jpg" alt="At Your Service Thumbnail">
+                    <img src="files/photos/projects/atYourService.webp" alt="At Your Service Thumbnail">
                     <br>
                     <h2><b>At Your Service</b></h2>
                     <p><a href="projects/atYourService.html" class="btn">Learn More</a> &nbsp; <a href="https://www.youtube.com/watch?v=lOoDZOqV85s" target="_blank" rel="noopener noreferrer" class="btn">Watch on Youtube</a></p>
@@ -139,7 +147,7 @@
         <a href="https://www.instagram.com/frameworks.pictures/" target="_blank" rel="noopener noreferrer"><img src="files/logos/socialIcons/instagram.png" width="30"></a>
         <br>
         <br>
-        <p>&copy; 2026 Frameworks Pictures</p>
+        <p>&copy; 2027 Frameworks Pictures<br>A DBA name of Frameworks Videography LLC</p>
         <p><a class="footanchor" href="mailto:hello@frameworkspictures.org">hello@frameworkspictures.org</a></p>
         <p>All Rights Reserved</p>
         <br>

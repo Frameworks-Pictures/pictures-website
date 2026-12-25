@@ -290,6 +290,19 @@ header img {
     margin: auto;
 }
 
+.ytembed {
+    width: 100%;
+    max-width: 500px;
+    height: 275px;
+    margin: auto;
+}
+.ytembedvert {
+    width: 100%;
+    max-width: 500px;
+    height: 750px;
+    margin: auto;
+}
+
 .card-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);

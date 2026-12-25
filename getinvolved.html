@@ -18,7 +18,7 @@
                 <div id="header">
                     <button class="mobileMenu">&#9776;</button>
                     <div class="logo"> 
-                        <a href="index.html"><img src="files/logos/long_white_text.png" alt="Frameworks Pictures Logo"></a>
+                        <a href="index.html"><img src="files/logos/FrameworksPicturesHorizontalWordmark-White.webp" alt="Frameworks Pictures Logo"></a>
                     </div>
                 </div>
                 <ul class="nav-links">
@@ -27,43 +27,45 @@
                     <li><a href="staff.html">Our Staff</a></li>
                     <li><a href="projects.html">Our Projects</a></li>
                     <li><a href="getinvolved.html">Get Involved</a></li>
-                    <li><a href="https://secure.givelively.org/donate/frameworks-pictures/">Donate</a></li>
+                    <li><a href="https://donorbox.org/frameworks-pictures">Donate</a></li>
                 </ul>
             </nav>
+            <div id="pleasekillme">
+                <ul class="mmNavLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="staff.html">Our Staff</a></li>
+                    <li><a href="projects.html">Our Projects</a></li>
+                    <li><a href="getinvolved.html">Get Involved</a></li>
+                    <li><a href="https://donorbox.org/frameworks-pictures">Donate</a></li>
+                </ul>
+            </div>
         </div>
     </header>
-    <div id="pleasekillme">
-                    <ul class="mmNavLinks">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="staff.html">Our Staff</a></li>
-                        <li><a href="projects.html">Our Projects</a></li>
-                        <li><a href="getinvolved.html">Get Involved</a></li>
-                        <li><a href="https://secure.givelively.org/donate/frameworks-pictures/">Donate</a></li>
-                    </ul>
-                <script>
-                    var acc = document.getElementsByClassName("mobileMenu");
 
-                    for (var i = 0; i < acc.length; i++) {
-                      acc[i].addEventListener("click", function() {
-                        this.classList.toggle("active");
+    <script>
+        var acc = document.getElementsByClassName("mobileMenu");
 
-                        var mmNavLinks = document.querySelectorAll(".mmNavLinks");
-                        mmNavLinks.forEach(function(link) {
-                          if (link.style.maxHeight) {
-                            link.style.maxHeight = null;
-                          } else {
-                            link.style.maxHeight = link.scrollHeight + "px";
-                          }
-                        });
-                      });
+        for (var i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+
+                var mmNavLinks = document.querySelectorAll(".mmNavLinks");
+                mmNavLinks.forEach(function(link) {
+                    if (link.style.maxHeight) {
+                        link.style.maxHeight = null;
+                    } else {
+                        link.style.maxHeight = link.scrollHeight + "px";
                     }
-                </script>
-            </div>
+                });
+            });
+        }
+    </script>
 
-<section id="portfoliohero">
+<section id="involvedhero">
     <div class="container">
         <h2>Get Involved</h2>
+        <p class="hero-credit">Image Credit: Demonte Thomas</p>
     </div>
 </section>
 
@@ -80,9 +82,7 @@
                 <a href="https://forms.cloud.microsoft/r/bUwk85MPX9" class="btn">Submit a script for Frameworks to film</a>
                 <p> Want to support us in other ways? Consider using the buttons below to donate!</p>
                 <br>
-                <!-- Begin Give Lively Fundraising Widget -->
-<script>gl=document.createElement('script');gl.src='https://secure.givelively.org/widgets/simple_donation/frameworks-pictures.js?show_suggested_amount_buttons=true&show_in_honor_of=false&address_required=false&has_required_custom_question=false&suggested_donation_amounts[]=25&suggested_donation_amounts[]=50&suggested_donation_amounts[]=100&suggested_donation_amounts[]=250';document.getElementsByTagName('head')[0].appendChild(gl);</script><div id="give-lively-widget" class="gl-simple-donation-widget"></div>
-<!-- End Give Lively Fundraising Widget -->
+                <script type="module" src="https://donorbox.org/widgets.js" async></script><dbox-widget campaign="frameworks-pictures" type="donation_form" enable-auto-scroll="true"></dbox-widget>
             </div>
         </div>
     </section>
@@ -99,7 +99,7 @@
         <a href="https://www.instagram.com/frameworks.pictures/" target="_blank" rel="noopener noreferrer"><img src="files/logos/socialIcons/instagram.png" width="30"></a>
         <br>
         <br>
-        <p>&copy; 2026 Frameworks Pictures</p>
+        <p>&copy; 2027 Frameworks Pictures<br>A DBA name of Frameworks Videography LLC</p>
         <p><a class="footanchor" href="mailto:hello@frameworkspictures.org">hello@frameworkspictures.org</a></p>
         <p>All Rights Reserved</p>
         <br>
